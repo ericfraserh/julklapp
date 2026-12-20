@@ -1,3 +1,6 @@
+Here's the complete page to paste. In GitHub, open `index.html` and tap the pencil icon (Edit). Select all the old text, delete it, paste the code below and click **Commit changes**.
+
+```html
 <!DOCTYPE html>
 <html lang="sv">
 <head>
@@ -85,7 +88,8 @@ a{color:var(--gold)}
 .card .tag{font-size:14px;color:var(--gold);margin:0 0 6px}
 #london{background:linear-gradient(160deg,#3a0b12,#1a0709);border-color:#5a1a22;z-index:2}
 #london.whoop{background:#151312;border-color:var(--line)}
-#whoop.big{border-color:#3a3530}
+#whoop.big{border-color:#3a3530;transition:padding .45s,border-color .3s}
+#whoop.big h3{transition:font-size .45s}
 .shake{animation:shake .45s}
 @keyframes shake{20%{translate:-8px 0}40%{translate:8px 0}60%{translate:-5px 0}80%{translate:5px 0}}
 .loader{margin:24px auto 0;max-width:320px;opacity:0;transition:opacity .2s}.loader.on{opacity:1}
@@ -291,16 +295,29 @@ $('open').addEventListener('click', ()=>show(2));
 const london = $('london'), whoopBtn = $('whoop');
 let busy = false;
 const setLondon = (tag,title,text,isWhoop) => { $('lTag').textContent=tag; $('lTitle').textContent=title; $('lText').textContent=text; london.classList.toggle('whoop',isWhoop); };
-const growWhoop = () => { whoopBtn.style.transform = 'scale('+(1+state.tries*0.05)+')'; whoopBtn.classList.add('big'); };
+const growWhoop = () => {
+  // Grow by layout (padding and type), not by scale, so it never overlaps the other card.
+  const n = Math.min(state.tries, 3);
+  whoopBtn.classList.add('big');
+  whoopBtn.style.paddingBlock = (22 + n*8)+'px';
+  whoopBtn.querySelector('h3').style.fontSize = (30 + n*4)+'px';
+};
 
 const dodge = () => {
   london.style.transform = 'none';
   const r = london.getBoundingClientRect();
-  const vw = innerWidth, vh = innerHeight;
-  const tx = 16 + Math.random()*Math.max(0, vw - r.width - 32);
-  const ty = 70 + Math.random()*Math.max(0, vh - r.height - 150);
-  const dx = tx - r.left, dy = ty - r.top;
-  london.style.transform = 'translate('+dx+'px,'+dy+'px) rotate('+(Math.random()*10-5)+'deg)';
+  const w = whoopBtn.getBoundingClientRect();
+  const vw = innerWidth, vh = innerHeight, m = 14;
+  const hits = (x,y) => !(x + r.width + m < w.left || x > w.right + m || y + r.height + m < w.top || y > w.bottom + m);
+  let tx = r.left, ty = r.top, ok = false;
+  for (let i=0; i<40 && !ok; i++) {
+    tx = 16 + Math.random()*Math.max(0, vw - r.width - 32);
+    ty = 16 + Math.random()*Math.max(0, vh - r.height - 110);
+    ok = !hits(tx,ty);
+  }
+  // No free spot found: hop just below the WHOOP card instead (still a visible jump).
+  if (!ok) { tx = r.left + (Math.random()<.5?-1:1)*Math.min(40, r.left); ty = Math.min(w.bottom + m + 40, vh - r.height - 16); }
+  london.style.transform = 'translate('+(tx - r.left)+'px,'+(ty - r.top)+'px) rotate('+(Math.random()*8-4)+'deg)';
 };
 
 const cardsEl = document.querySelector('.cards');
@@ -324,7 +341,9 @@ london.addEventListener('click', async () => {
   hot?.snapshot(()=>state);
   if (state.tries === 1) {
     await load('Registrerar ditt val…', 1500);
-    dodge(); growWhoop();
+    growWhoop();
+    await wait(480);
+    dodge();
     toast('Haha, för långsam! Försök igen.', 2600);
     await load('Laddar nytt försök…', 2400);
   } else if (state.tries === 2) {
@@ -437,3 +456,4 @@ hot ? hot.ready(start) : start({});
 </script>
 </body>
 </html>
+```
