@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>God jul, Lisa</title>
+<meta name="claude:search" content="A personal Christmas gift page in Swedish with a short love note and a playful choice between two gifts. One option keeps dodging and teasing before it can be picked, then a curtain opens on a West End theatre weekend and a calendar to choose the weekend. Elegant black, gold and deep red, like a theatre programme or gift card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0b0a0a;--ink:#f3ede2;--mute:#b4aa9a;--gold:#d4af5f;--red:#8e1420;--red2:#5a0b13;--line:#2a2522}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:17px/1.55 Jost,system-ui,sans-serif;overflow-x:clip;min-height:100vh;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0;color:var(--ink)}
+.step{display:none;min-height:100vh;padding:max(28px,4vw) max(20px,5vw)}.step.on{display:block}
+.wrap{max-width:560px;margin:0 auto}
+.btn{appearance:none;border:1px solid var(--gold);background:var(--gold);color:#140f08;font:500 17px Jost,sans-serif;min-height:52px;padding:0 28px;border-radius:999px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--gold)}
+.btn:focus-visible,.card:focus-visible,.day:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+a{color:var(--gold)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- 1. Intro -->
+<style>
+#s1{display:none;flex-direction:column;justify-content:center;text-align:center;background:radial-gradient(120% 70% at 50% 0%,#2a0a0f 0%,var(--bg) 60%)}
+#s1.on{display:flex}
+#s1 svg{width:min(260px,62vw);height:auto;margin:0 auto 8px;display:block}
+#s1 h1{font-size:clamp(46px,12vw,64px)}
+#s1 h1 i{color:var(--gold);font-style:italic;font-weight:500}
+.note{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:clamp(22px,5.6vw,26px);line-height:1.3;margin:22px auto 6px;max-width:30ch}
+.sign{color:var(--gold);font-family:"Cormorant Garamond",serif;font-size:22px;margin:0 0 26px}
+.hint{color:var(--mute);font-size:15px;margin:0 0 22px}
+.glass{transform-origin:50% 100%;animation:clink 3.2s ease-in-out infinite}
+.glass.r{animation-delay:.1s;animation-name:clinkR}
+@keyframes clink{0%,70%,100%{transform:rotate(0)}80%{transform:rotate(7deg)}}
+@keyframes clinkR{0%,70%,100%{transform:rotate(0)}80%{transform:rotate(-7deg)}}
+.bub{animation:rise 2.6s linear infinite;opacity:.8}
+@keyframes rise{from{transform:translateY(0);opacity:.9}to{transform:translateY(-34px);opacity:0}}
+</style>
+<section class="step" id="s1">
+  <div class="wrap">
+    <svg viewBox="0 0 240 200" aria-hidden="true">
+      <defs>
+        <linearGradient id="champ" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3d98b"/><stop offset="1" stop-color="#c79a3c"/></linearGradient>
+        <linearGradient id="gl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity=".06"/></linearGradient>
+      </defs>
+      <g fill="#d4af5f" opacity=".7"><circle cx="40" cy="30" r="1.6"/><circle cx="200" cy="22" r="1.4"/><circle cx="120" cy="12" r="2"/><circle cx="22" cy="96" r="1.2"/><circle cx="222" cy="88" r="1.6"/></g>
+      <g class="glass" style="transform-box:fill-box">
+        <path d="M78 40 h36 l-4 52 q-14 14 -28 0z" fill="url(#gl)" stroke="#e9dcc2" stroke-opacity=".6"/>
+        <path d="M80 58 h32 l-2.6 33 q-13.4 12 -26.8 0z" fill="url(#champ)"/>
+        <circle class="bub" cx="92" cy="84" r="1.6" fill="#fff8e0"/><circle class="bub" cx="100" cy="80" r="1.2" fill="#fff8e0" style="animation-delay:1.1s"/>
+        <rect x="94" y="100" width="4" height="56" fill="#e9dcc2" opacity=".7"/>
+        <ellipse cx="96" cy="160" rx="20" ry="4.5" fill="#e9dcc2" opacity=".7"/>
+      </g>
+      <g class="glass r" style="transform-box:fill-box">
+        <path d="M126 40 h36 l-4 52 q-14 14 -28 0z" fill="url(#gl)" stroke="#e9dcc2" stroke-opacity=".6"/>
+        <path d="M128 58 h32 l-2.6 33 q-13.4 12 -26.8 0z" fill="url(#champ)"/>
+        <circle class="bub" cx="142" cy="84" r="1.4" fill="#fff8e0" style="animation-delay:.6s"/><circle class="bub" cx="150" cy="78" r="1.1" fill="#fff8e0" style="animation-delay:1.7s"/>
+        <rect x="142" y="100" width="4" height="56" fill="#e9dcc2" opacity=".7"/>
+        <ellipse cx="144" cy="160" rx="20" ry="4.5" fill="#e9dcc2" opacity=".7"/>
+      </g>
+      <path d="M60 182 q60 -14 120 0" stroke="#8e1420" stroke-width="3" fill="none"/>
+    </svg>
+    <h1>God jul, <i>Lisa</i></h1>
+    <p class="note">Tack för att du alltid har tålamod med mig och för att du gör mig bättre. Jag älskar dig till månen och tillbaka.</p>
+    <p class="sign">/ Eric</p>
+    <p class="hint">Häll upp ett glas champagne först. Sen får du välja din julklapp.</p>
+    <button class="btn" id="open">Öppna julklappen</button>
+  </div>
+</section>
+
+<!-- 2. Choice -->
+<style>
+#s2{text-align:center;position:relative;overflow:hidden}
+#s2 h2{font-size:clamp(36px,9vw,48px);margin:8px 0 6px}
+#s2 .sub{color:var(--mute);margin:0 0 26px}
+.cards{display:grid;gap:16px}
+.card{appearance:none;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;border-radius:18px;padding:22px 22px 24px;border:1px solid var(--line);background:#151312;position:relative;transition:transform .45s cubic-bezier(.3,1.4,.5,1),background .3s,border-color .3s;touch-action:manipulation}
+.card h3{font-size:30px;margin:2px 0 6px}
+.card p{margin:0;color:var(--mute);font-size:16px}
+.card .tag{font-size:14px;color:var(--gold);margin:0 0 6px}
+#london{background:linear-gradient(160deg,#3a0b12,#1a0709);border-color:#5a1a22;z-index:2}
+#london.whoop{background:#151312;border-color:var(--line)}
+#whoop.big{border-color:#3a3530;transition:padding .45s,border-color .3s}
+#whoop.big h3{transition:font-size .45s}
+.shake{animation:shake .45s}
+@keyframes shake{20%{translate:-8px 0}40%{translate:8px 0}60%{translate:-5px 0}80%{translate:5px 0}}
+.loader{margin:24px auto 0;max-width:320px;opacity:0;transition:opacity .2s}.loader.on{opacity:1}
+.loader p{font-size:15px;color:var(--mute);margin:0 0 8px}
+.track{height:6px;background:#2a2522;border-radius:9px;overflow:hidden}.fill{height:100%;width:0;background:var(--gold)}
+.cards.locked .card{opacity:.55;pointer-events:none}
+.toast{position:fixed;left:50%;bottom:max(28px,env(safe-area-inset-bottom,0px));translate:-50% 0;background:var(--ink);color:#140f08;padding:14px 20px;border-radius:14px;font-weight:500;width:max-content;max-width:calc(100vw - 32px);text-align:center;opacity:0;transition:opacity .25s,transform .25s;transform:translateY(10px);z-index:9;pointer-events:none}
+.toast.show{opacity:1;transform:none}
+</style>
+<section class="step" id="s2">
+  <div class="wrap">
+    <h2>Välj din julklapp</h2>
+    <p class="sub">Två alternativ. Välj klokt.</p>
+    <div class="cards">
+      <button class="card" id="whoop">
+        <p class="tag">Alternativ 1</p>
+        <h3>En WHOOP</h3>
+        <p>Ett band som mäter sömn, återhämtning och träning. Dygnet runt.</p>
+      </button>
+      <button class="card" id="london">
+        <p class="tag" id="lTag">Alternativ 2</p>
+        <h3 id="lTitle">En musikalhelg i London</h3>
+        <p id="lText">Les Misérables i West End. Du och jag.</p>
+      </button>
+    </div>
+    <div class="loader" id="loader" aria-live="polite"><p id="loadTxt"></p><div class="track"><div class="fill" id="fill"></div></div></div>
+  </div>
+</section>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 3. Reveal: theatre + calendar -->
+<style>
+#s3{padding:0;position:relative}
+.curtain{position:fixed;inset:0;z-index:8;pointer-events:none;display:flex}
+.curtain i{flex:1;background:repeating-linear-gradient(90deg,#6d0f19 0 14px,#8e1420 14px 30px,#5a0b13 30px 40px);transition:transform 1.6s cubic-bezier(.7,0,.3,1)}
+.curtain.open i:first-child{transform:translateX(-102%)}.curtain.open i:last-child{transform:translateX(102%)}
+.hero{text-align:center;padding:max(36px,5vw) max(20px,5vw) 8px;background:radial-gradient(100% 60% at 50% 100%,#3a0b12 0%,var(--bg) 70%)}
+.hero h2{font-size:clamp(40px,11vw,58px)}
+.hero h2 i{color:var(--gold);font-weight:500}
+.hero p{color:var(--mute);margin:10px auto 0;max-width:34ch}
+.hero svg{display:block;width:100%;max-width:560px;height:auto;margin:22px auto 0}
+.bulb{animation:blink 1.4s steps(2) infinite}
+.bulb:nth-child(2n){animation-delay:.7s}
+@keyframes blink{50%{opacity:.35}}
+.conf{position:fixed;top:-12px;width:7px;height:12px;z-index:7;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+</style>
+<section class="step" id="s3">
+  <div class="curtain" id="curtain"><i></i><i></i></div>
+  <div class="hero">
+    <h2>Vi ska till <i>London</i></h2>
+    <p>En helg i West End, Les Misérables på lördagskvällen och bara vi två.</p>
+    <svg viewBox="0 0 560 330" role="img" aria-label="Teaterfasad med upplyst skylt för Les Misérables">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0a0a" stop-opacity="0"/><stop offset="1" stop-color="#1c1416"/></linearGradient>
+        <linearGradient id="stone" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b3430"/><stop offset="1" stop-color="#2a2421"/></linearGradient>
+        <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5d98e"/><stop offset="1" stop-color="#b9822f"/></linearGradient>
+      </defs>
+      <rect width="560" height="330" fill="url(#sky)"/>
+      <!-- neighbouring buildings -->
+      <rect x="0" y="70" width="96" height="260" fill="#1b1716"/><rect x="464" y="54" width="96" height="276" fill="#1b1716"/>
+      <g fill="#3a2f22"><rect x="18" y="96" width="20" height="28"/><rect x="56" y="96" width="20" height="28"/><rect x="18" y="146" width="20" height="28"/><rect x="484" y="84" width="20" height="28"/><rect x="522" y="84" width="20" height="28"/><rect x="522" y="134" width="20" height="28"/></g>
+      <rect x="56" y="146" width="20" height="28" fill="#c79a3c" opacity=".6"/><rect x="484" y="134" width="20" height="28" fill="#c79a3c" opacity=".6"/>
+      <!-- theatre facade -->
+      <path d="M104 330 V60 Q280 18 456 60 V330z" fill="url(#stone)"/>
+      <path d="M104 60 Q280 18 456 60" stroke="#5a4f46" stroke-width="5" fill="none"/>
+      <g fill="url(#win)"><path d="M150 84 h36 v40 h-36z"/><path d="M262 76 h36 v48 h-36z"/><path d="M374 84 h36 v40 h-36z"/></g>
+      <g stroke="#2a2421" stroke-width="3"><path d="M168 84 v40M280 76 v48M392 84 v40"/></g>
+      <g fill="#4a413a"><rect x="128" y="132" width="304" height="8"/><rect x="126" y="60" width="10" height="270"/><rect x="424" y="60" width="10" height="270"/></g>
+      <!-- marquee -->
+      <rect x="112" y="150" width="336" height="76" rx="4" fill="#0e0c0b" stroke="#d4af5f" stroke-width="3"/>
+      <g fill="#ffe7a6">
+        <circle class="bulb" cx="124" cy="160" r="3"/><circle class="bulb" cx="148" cy="160" r="3"/><circle class="bulb" cx="172" cy="160" r="3"/><circle class="bulb" cx="196" cy="160" r="3"/><circle class="bulb" cx="220" cy="160" r="3"/><circle class="bulb" cx="244" cy="160" r="3"/><circle class="bulb" cx="268" cy="160" r="3"/><circle class="bulb" cx="292" cy="160" r="3"/><circle class="bulb" cx="316" cy="160" r="3"/><circle class="bulb" cx="340" cy="160" r="3"/><circle class="bulb" cx="364" cy="160" r="3"/><circle class="bulb" cx="388" cy="160" r="3"/><circle class="bulb" cx="412" cy="160" r="3"/><circle class="bulb" cx="436" cy="160" r="3"/>
+        <circle class="bulb" cx="124" cy="216" r="3"/><circle class="bulb" cx="148" cy="216" r="3"/><circle class="bulb" cx="172" cy="216" r="3"/><circle class="bulb" cx="196" cy="216" r="3"/><circle class="bulb" cx="220" cy="216" r="3"/><circle class="bulb" cx="244" cy="216" r="3"/><circle class="bulb" cx="268" cy="216" r="3"/><circle class="bulb" cx="292" cy="216" r="3"/><circle class="bulb" cx="316" cy="216" r="3"/><circle class="bulb" cx="340" cy="216" r="3"/><circle class="bulb" cx="364" cy="216" r="3"/><circle class="bulb" cx="388" cy="216" r="3"/><circle class="bulb" cx="412" cy="216" r="3"/><circle class="bulb" cx="436" cy="216" r="3"/>
+      </g>
+      <text x="280" y="197" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="30" font-weight="600" fill="#f3ede2">LES MISÉRABLES</text>
+      <text x="280" y="250" text-anchor="middle" font-family="Jost, sans-serif" font-size="15" fill="#d4af5f" letter-spacing="2">SONDHEIM THEATRE</text>
+      <!-- doors -->
+      <g fill="#5a0b13" stroke="#8e1420" stroke-width="2"><rect x="168" y="266" width="56" height="64"/><rect x="252" y="266" width="56" height="64"/><rect x="336" y="266" width="56" height="64"/></g>
+      <g fill="#f5d98e" opacity=".5"><rect x="174" y="272" width="44" height="20"/><rect x="258" y="272" width="44" height="20"/><rect x="342" y="272" width="44" height="20"/></g>
+      <rect x="0" y="326" width="560" height="4" fill="#3a3330"/>
+    </svg>
+  </div>
+</section>
+
+<!-- 3b. About the theatre -->
+<style>
+.about{padding:28px max(20px,5vw) 8px}
+.about h3{font-size:30px;margin:0 0 10px}
+.about p{margin:0 0 14px;color:#ddd4c4}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 4px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #4a3f30;border-radius:999px;text-decoration:none;font-size:15px}
+.hotel{margin-top:18px;padding:14px 16px;border-left:2px solid var(--red);color:var(--mute);font-style:italic;font-family:"Cormorant Garamond",serif;font-size:20px}
+</style>
+<div class="about wrap" id="about" hidden>
+  <h3>Teatern</h3>
+  <p>Sondheim Theatre ligger på Shaftesbury Avenue, mitt i West End. Den öppnade 1907 som Queen’s Theatre och bytte namn 2019 efter kompositören Stephen Sondheim.</p>
+  <p>Les Misérables har spelats här sedan 2004. Musikalen hade Londonpremiär 1985 och är den musikal som spelats längst i West End.</p>
+  <div class="links">
+    <a href="https://www.delfontmackintosh.co.uk/whats-on/les-miserables">Om föreställningen</a>
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=Sondheim+Theatre+London">Visa på kartan</a>
+  </div>
+  <p class="hotel">Och hotellet? Det får förbli en överraskning tills vidare.</p>
+</div>
+
+<!-- 3c. Calendar -->
+<style>
+.cal{padding:24px max(20px,5vw) 120px}
+.cal h3{font-size:34px;margin:0 0 6px}
+.cal .sub{color:var(--mute);margin:0 0 20px}
+.month{margin:0 0 26px}
+.month h4{font:500 17px Jost,sans-serif;color:var(--gold);margin:0 0 10px;text-transform:capitalize}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.dow{font-size:13px;color:var(--mute);text-align:center;padding-bottom:4px}
+.day{appearance:none;border:0;background:transparent;color:#6f675d;font:16px Jost,sans-serif;min-height:44px;border-radius:10px;padding:0}
+.day.we{color:var(--ink);background:#1b1817;cursor:pointer}
+.day.we.taken{color:#5d554c;background:repeating-linear-gradient(135deg,#161413 0 6px,#1d1a18 6px 12px);text-decoration:line-through;cursor:not-allowed}
+.day.we.maybe{box-shadow:inset 0 0 0 1px var(--gold);color:var(--gold)}
+.day.we.sel{background:var(--red);color:#fff}
+.day.we.sat.sel{background:var(--gold);color:#140f08;font-weight:500}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mute);margin:0 0 18px}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:#1b1817}
+.legend .t::before{background:repeating-linear-gradient(135deg,#161413 0 3px,#2a2522 3px 6px)}
+.legend .k::before{background:#1b1817;box-shadow:inset 0 0 0 1px var(--gold)}
+.legend .s::before{background:var(--gold)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:14px max(20px,5vw) max(14px,env(safe-area-inset-bottom,0px));background:rgba(11,10,10,.94);border-top:1px solid var(--line);display:flex;align-items:center;gap:14px;transform:translateY(110%);transition:transform .35s}
+.bar.show{transform:none}
+.bar p{margin:0;flex:1;font-family:"Cormorant Garamond",serif;font-size:21px;line-height:1.15}
+</style>
+<div class="cal wrap" id="cal" hidden>
+  <h3>Välj vår helg</h3>
+  <p class="sub">Fredag till söndag, någon gång januari–mars. Föreställningen blir på lördagskvällen.</p>
+  <div class="legend"><span>Ledig helg</span><span class="t">Upptagen</span><span class="k">Kanske</span><span class="s">Teaterkväll</span></div>
+  <div id="months"></div>
+</div>
+<div class="bar" id="bar"><p id="selTxt"></p><button class="btn" id="confirm">Den här!</button></div>
+
+<!-- 4. Done -->
+<style>
+#s4{display:none;flex-direction:column;justify-content:center;text-align:center;background:radial-gradient(120% 70% at 50% 100%,#3a0b12 0%,var(--bg) 65%)}
+#s4.on{display:flex}
+.ticket{position:relative;margin:0 auto 28px;max-width:380px;background:var(--ink);color:#140f08;border-radius:16px;padding:26px 24px;text-align:left;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.ticket::before,.ticket::after{content:"";position:absolute;top:58%;width:26px;height:26px;border-radius:50%;background:#1c0a0d}
+.ticket::before{left:-13px}.ticket::after{right:-13px}
+.ticket small{display:block;color:#7a6a52;font-size:14px}
+.ticket h3{color:#140f08;font-size:34px;margin:4px 0 14px}
+.ticket .row{display:flex;justify-content:space-between;gap:12px;border-top:1px dashed #b9ab92;padding-top:14px;margin-top:14px}
+.ticket .row b{display:block;font-weight:500;font-size:17px}
+#s4 h2{font-size:clamp(38px,10vw,52px);margin:0 0 10px}
+#s4 p.m{color:var(--mute);margin:0 0 24px}
+</style>
+<section class="step" id="s4">
+  <div class="wrap">
+    <h2>Då är det bestämt</h2>
+    <p class="m">Ta en skärmbild och spara den. Vi ses i London.</p>
+    <div class="ticket">
+      <small>Biljett för två</small>
+      <h3>Les Misérables</h3>
+      <small>Sondheim Theatre, West End, London</small>
+      <div class="row">
+        <div><small>Föreställning</small><b id="tShow"></b></div>
+        <div><small>Helgen</small><b id="tWeek"></b></div>
+      </div>
+    </div>
+    <button class="btn ghost" id="change">Ändra helg</button>
+  </div>
+</section>
+
+<script>
+{
+// Weekends that are already taken. Each entry is the Friday of that weekend (YYYY-MM-DD).
+const TAKEN = ['2027-01-01','2027-01-08','2027-01-22','2027-02-12','2027-02-26'];
+// Weekends that might work (another trip may land there).
+const MAYBE = ['2027-02-19','2027-03-05'];
+const MONTHS = [[2027,0],[2027,1],[2027,2]];
+
+const $ = id => document.getElementById(id);
+const mNames = ['januari','februari','mars','april','maj','juni','juli','augusti','september','oktober','november','december'];
+const dNames = ['sön','mån','tis','ons','tors','fre','lör'];
+const key = d => d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const parse = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y,m-1,d); };
+const addD = (d,n) => new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
+
+let state = {step:1, tries:0, sel:null};
+const hot = window.claude?.hot;
+
+const toastEl = $('toast'); let tt;
+const toast = (msg, ms=2200) => { clearTimeout(tt); toastEl.textContent = msg; toastEl.classList.add('show'); tt = setTimeout(()=>toastEl.classList.remove('show'), ms); };
+
+const show = n => {
+  state.step = n;
+  for (const i of [1,2,3,4]) $('s'+i).classList.toggle('on', i===n);
+  $('about').hidden = $('cal').hidden = n!==3;
+  $('bar').classList.toggle('show', n===3 && !!state.sel);
+  scrollTo(0,0);
+  hot?.snapshot(()=>state);
+};
+
+// Step 1
+$('open').addEventListener('click', ()=>show(2));
+
+// Step 2: the trick
+const london = $('london'), whoopBtn = $('whoop');
+let busy = false;
+const setLondon = (tag,title,text,isWhoop) => { $('lTag').textContent=tag; $('lTitle').textContent=title; $('lText').textContent=text; london.classList.toggle('whoop',isWhoop); };
+const growWhoop = () => {
+  // Grow by layout (padding and type), not by scale, so it never overlaps the other card.
+  const n = Math.min(state.tries, 3);
+  whoopBtn.classList.add('big');
+  whoopBtn.style.paddingBlock = (22 + n*8)+'px';
+  whoopBtn.querySelector('h3').style.fontSize = (30 + n*4)+'px';
+};
+
+const dodge = () => {
+  london.style.transform = 'none';
+  const r = london.getBoundingClientRect();
+  const w = whoopBtn.getBoundingClientRect();
+  const vw = innerWidth, vh = innerHeight, m = 14;
+  const hits = (x,y) => !(x + r.width + m < w.left || x > w.right + m || y + r.height + m < w.top || y > w.bottom + m);
+  let tx = r.left, ty = r.top, ok = false;
+  for (let i=0; i<40 && !ok; i++) {
+    tx = 16 + Math.random()*Math.max(0, vw - r.width - 32);
+    ty = 16 + Math.random()*Math.max(0, vh - r.height - 110);
+    ok = !hits(tx,ty);
+  }
+  // No free spot found: hop just below the WHOOP card instead (still a visible jump).
+  if (!ok) { tx = r.left + (Math.random()<.5?-1:1)*Math.min(40, r.left); ty = Math.min(w.bottom + m + 40, vh - r.height - 16); }
+  london.style.transform = 'translate('+(tx - r.left)+'px,'+(ty - r.top)+'px) rotate('+(Math.random()*8-4)+'deg)';
+};
+
+const cardsEl = document.querySelector('.cards');
+const wait = ms => new Promise(r=>setTimeout(r,ms));
+const load = async (msg, ms) => {
+  const f = $('fill');
+  $('loadTxt').textContent = msg;
+  f.style.transition = 'none'; f.style.width = '0';
+  $('loader').classList.add('on');
+  void f.offsetWidth;
+  f.style.transition = 'width '+ms+'ms linear'; f.style.width = '100%';
+  await wait(ms);
+  $('loader').classList.remove('on');
+};
+const lock = on => { busy = on; cardsEl.classList.toggle('locked', on); };
+
+london.addEventListener('click', async () => {
+  if (busy) return;
+  lock(true);
+  state.tries++;
+  hot?.snapshot(()=>state);
+  if (state.tries === 1) {
+    await load('Registrerar ditt val…', 1500);
+    growWhoop();
+    await wait(480);
+    dodge();
+    toast('Haha, för långsam! Försök igen.', 2600);
+    await load('Laddar nytt försök…', 2400);
+  } else if (state.tries === 2) {
+    await load('Registrerar ditt val…', 1700);
+    london.style.transform = 'none';
+    setLondon('Alternativ 2','En WHOOP','Utmärkt val. Sömnspårning för hela familjen.',true);
+    toast('Grattis! En WHOOP blir det.', 2000);
+    await wait(2300);
+    toast('…skojar bara. Ett försök till?', 2600);
+    setLondon('Alternativ 2','En musikalhelg i London','Les Misérables i West End. Du och jag.',false);
+    growWhoop();
+    await load('Laddar sista försöket…', 2200);
+  } else {
+    await load('Registrerar ditt val…', 2200);
+    reveal();
+  }
+  lock(false);
+});
+
+whoopBtn.addEventListener('click', async () => {
+  if (busy) return;
+  lock(true);
+  whoopBtn.classList.remove('shake'); void whoopBtn.offsetWidth; whoopBtn.classList.add('shake');
+  const lines = ['Säker? Tänk på West End…','Hmm. Pröva det andra alternativet.','WHOOP är slutsålt.'];
+  toast(lines[Math.floor(Math.random()*lines.length)], 2400);
+  await load('Ett ögonblick…', 1800);
+  lock(false);
+});
+
+const confetti = () => {
+  const cols = ['#d4af5f','#f3ede2','#8e1420','#f5d98e'];
+  for (let i=0;i<60;i++){
+    const c = document.createElement('i');
+    c.className = 'conf';
+    c.style.left = Math.random()*100+'vw';
+    c.style.background = cols[i%cols.length];
+    c.style.animationDuration = (2.4+Math.random()*2.2)+'s';
+    c.style.animationDelay = (Math.random()*0.8)+'s';
+    document.body.appendChild(c);
+    setTimeout(()=>c.remove(), 6000);
+  }
+};
+
+const reveal = () => {
+  const cur = $('curtain');
+  cur.classList.remove('open');
+  show(3);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{ cur.classList.add('open'); }));
+  setTimeout(confetti, 700);
+};
+
+// Step 3: calendar
+const fmtWeek = fri => {
+  const sun = addD(fri,2);
+  return fri.getMonth()===sun.getMonth()
+    ? fri.getDate()+'–'+sun.getDate()+' '+mNames[sun.getMonth()]
+    : fri.getDate()+' '+mNames[fri.getMonth()]+' – '+sun.getDate()+' '+mNames[sun.getMonth()];
+};
+const fridayOf = d => addD(d, d.getDay()===6 ? -1 : d.getDay()===0 ? -2 : 0);
+
+const renderCal = () => {
+  const dow = ['mån','tis','ons','tor','fre','lör','sön'].map(d=>'<div class="dow">'+d+'</div>').join('');
+  $('months').innerHTML = MONTHS.map(([y,m])=>{
+    const first = new Date(y,m,1), days = new Date(y,m+1,0).getDate();
+    const pad = (first.getDay()+6)%7;
+    let cells = '<div></div>'.repeat(pad);
+    for (let d=1; d<=days; d++){
+      const dt = new Date(y,m,d), wd = dt.getDay();
+      const we = wd===5||wd===6||wd===0;
+      if (!we) { cells += '<div class="day">'+d+'</div>'; continue; }
+      const fk = key(fridayOf(dt));
+      const taken = TAKEN.includes(fk);
+      const sel = state.sel===fk, maybe = MAYBE.includes(fk);
+      cells += '<button class="day we'+(wd===6?' sat':'')+(taken?' taken':'')+(maybe?' maybe':'')+(sel?' sel':'')+'" data-f="'+fk+'"'+(taken?' aria-disabled="true"':'')+' aria-label="'+dNames[wd]+' '+d+' '+mNames[m]+(taken?', upptagen':maybe?', kanske':'')+'">'+d+'</button>';
+    }
+    return '<div class="month"><h4>'+mNames[m]+' '+y+'</h4><div class="grid">'+dow+cells+'</div></div>';
+  }).join('');
+};
+
+$('months').addEventListener('click', e => {
+  const b = e.target.closest('.day.we'); if (!b) return;
+  if (b.classList.contains('taken')) { toast('Den helgen är vi redan upptagna.'); return; }
+  state.sel = b.dataset.f;
+  renderCal();
+  $('selTxt').textContent = fmtWeek(parse(state.sel)) + (MAYBE.includes(state.sel) ? ' (kanske)' : '');
+  $('bar').classList.add('show');
+  if (MAYBE.includes(state.sel)) toast('Den helgen är ett kanske – vi kan ha en annan resa då.', 2800);
+  hot?.snapshot(()=>state);
+});
+
+$('confirm').addEventListener('click', () => {
+  if (!state.sel) return;
+  const fri = parse(state.sel), sat = addD(fri,1);
+  $('tShow').textContent = 'lör '+sat.getDate()+' '+mNames[sat.getMonth()]+', 19.30';
+  $('tWeek').textContent = fmtWeek(fri);
+  show(4); confetti();
+});
+$('change').addEventListener('click', ()=>{ show(3); $('cal').scrollIntoView(); });
+
+const start = d => {
+  if (d && d.step) state = Object.assign(state, d);
+  renderCal();
+  if (state.sel) $('selTxt').textContent = fmtWeek(parse(state.sel));
+  if (state.step===3) $('curtain').classList.add('open');
+  if (state.step===4) { show(3); $('confirm').click(); return; }
+  show(state.step);
+};
+hot ? hot.ready(start) : start({});
+}
+</script>
+</body>
+</html>
